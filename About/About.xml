@@ -3,9 +3,7 @@
     <packageId>wishRobber.isekairunecomponentfix</packageId>
     <name>Isekai Runes Use Refinement Component</name>
     <author>wishRobber</author>
-    <description>Isekai RPG Leveling's "Refinement Component Def" setting overrides the component used by the Refinement Forge, but the Runic Station's rune recipes (sharpness, havoc, devastation, etc.) hardcode ComponentIndustrial in XML and ignore it.
-
-This patch makes those rune recipes use the same configured component as the forge. It reads Isekai's own ForgeUtility.RefinementComponent and re-applies whenever the setting changes, so the runic station and the forge always stay in sync. If the configured def is invalid/empty it falls back to ComponentIndustrial, exactly like the forge.</description>
+    <description>Make Isekai's runic station respect your refinement component setting. The rune recipes ignore Isekai RPG Leveling's configurable component and demand industrial components — this syncs the runic station to the same component as the Refinement Forge.</description>
     <supportedVersions>
         <li>1.6</li>
     </supportedVersions>
