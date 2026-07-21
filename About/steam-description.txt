@@ -1,0 +1,9 @@
+[b]Runes respect your component setting.[/b] Isekai's rune recipes ignore its configurable refinement component and demand industrial components instead. This syncs the runic station to the same component as the Refinement Forge.
+
+[hr][/hr]
+[b]What's inside[/b]
+[list]
+[*][b]One consistent component.[/b] Rune recipes use whatever component you set for refinement, not hardcoded industrial components.
+[*][b]Matches the Refinement Forge.[/b] The runic station and forge finally agree.
+[*][b]Requires Isekai RPG Leveling.[/b]
+[/list]
